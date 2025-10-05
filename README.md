@@ -20,8 +20,8 @@ A Streamlit dashboard for analyzing AVOXI billing data with scenario planning ca
 ### Option 1: Local Development
 ```bash
 # 1. Clone the repository
-git clone https://github.com/YOUR_USERNAME/avoxi-billing-dashboard.git
-cd avoxi-billing-dashboard
+git clone https://github.com/JusTraderZulu/AVOXI.git
+cd AVOXI
 
 # 2. Create virtual environment
 python -m venv venv
@@ -44,7 +44,7 @@ streamlit run app/streamlit_app.py
 ```
 
 ### Option 3: Live Demo
-🌐 **[View Live Dashboard](https://YOUR_APP_URL.streamlit.app)** (Update with your Streamlit Cloud URL)
+🌐 **[Deploy to Streamlit Cloud](https://share.streamlit.io)** - Use repository: `JusTraderZulu/AVOXI`
 
 The dashboard will open in your browser at `http://localhost:8501`
 

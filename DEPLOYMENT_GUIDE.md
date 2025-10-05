@@ -31,7 +31,7 @@
 2. **Sign in** with your GitHub account
 3. **Click "New app"**
 4. **Configure deployment**:
-   - Repository: `YOUR_USERNAME/avoxi-billing-dashboard`
+   - Repository: `JusTraderZulu/AVOXI`
    - Branch: `main`
    - Main file path: `app/streamlit_app.py`
    - App URL: `avoxi-billing-dashboard` (or custom name)
